@@ -423,17 +423,23 @@ In this time I was unfortunately unable to find much time to work on my project 
 
 ![simple adder in digital](images/image.png)
 
-### December 30, 2026 - Catching up
-I have not updated this since October because I was busy with my new school, but I did get something working in November.
+### December 30, 2026 - First circuit on real hardware!
+I have not updated this since October because I was busy with my new school. Today my 1-bit adder runs on a real FPGA.
 
-**First time running something on real hardware!**
-I installed the FPGA tools (OSS CAD Suite) and got a binary counter working on the Tang Nano 20K. It counts up in binary on the 6 LEDs. The board's clock is very fast (27 MHz), so the counter is 25 bits long and the LEDs only show the top 6 bits. The LEDs turn on with a 0 instead of a 1, so I had to invert the output.
+**November:** 
+I got a binary counter working on the Tang Nano 20K, to learn how to get Verilog onto the board.
 
-I also tried to export my adder from Digital to Verilog, but the file came out empty. I think it is because I did not name the inputs and outputs.
+**Today:** 
+In October my adder exported from Digital as an empty file. The problem was that I had not named the inputs and outputs. After I named them, the export worked.
 
-**Next:** 
-Fix the export and run the adder on the FPGA, using the two buttons as inputs.
+The LEDs on the board turn on with a 0 instead of a 1, so I added a NOT gate before each output. The two buttons are A and B. One button lights up Sum. Both buttons turn Sum off and light up Cout, because 1 + 1 = 10 in binary.
 
+I had help from AI (Claude) with setting up the Gowin software, the pin file and loading it onto the board. The circuit is my own.
+
+**Takeaway**:
+Name your inputs and outputs, and check that the exported file is not empty.
+
+**Next:** Chain 8 of these together to make an 8-bit adder.
 
 **Step 2 — Design an FPGA** 
 
