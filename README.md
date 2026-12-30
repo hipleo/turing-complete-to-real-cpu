@@ -435,6 +435,8 @@ In October my adder exported from Digital as an empty file. The problem was that
 The LEDs on the board turn on with a 0 instead of a 1, so I added a NOT gate before each output. The two buttons are A and B. One button lights up Sum. Both buttons turn Sum off and light up Cout, because 1 + 1 = 10 in binary.
 
 ![simple adder in digital](images/inverse_output_adder)
+adder working on FPGA:
+https://drive.google.com/file/d/1AP-_i63CCeJ4kdsDtk7h2jRnq7gC_Acq/view?usp=sharing
 
 I had help from AI (Claude) with setting up the Gowin software, the pin file and loading it onto the board. The circuit is my own.
 
