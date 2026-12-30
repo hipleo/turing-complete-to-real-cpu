@@ -433,6 +433,7 @@ I got a binary counter working on the Tang Nano 20K, to learn how to get Verilog
 In October my adder exported from Digital as an empty file. The problem was that I had not named the inputs and outputs. After I named them, the export worked.
 
 The LEDs on the board turn on with a 0 instead of a 1, so I added a NOT gate before each output. The two buttons are A and B. One button lights up Sum. Both buttons turn Sum off and light up Cout, because 1 + 1 = 10 in binary.
+![simple adder in digital](images/inverse_output_adder.png)
 
 I had help from AI (Claude) with setting up the Gowin software, the pin file and loading it onto the board. The circuit is my own.
 
