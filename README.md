@@ -423,6 +423,17 @@ In this time I was unfortunately unable to find much time to work on my project 
 
 ![simple adder in digital](images/image.png)
 
+### December 30, 2026 - Catching up
+I have not updated this since October because I was busy with my new school, but I did get something working in November.
+
+**First time running something on real hardware!**
+I installed the FPGA tools (OSS CAD Suite) and got a binary counter working on the Tang Nano 20K. It counts up in binary on the 6 LEDs. The board's clock is very fast (27 MHz), so the counter is 25 bits long and the LEDs only show the top 6 bits. The LEDs turn on with a 0 instead of a 1, so I had to invert the output.
+
+I also tried to export my adder from Digital to Verilog, but the file came out empty. I think it is because I did not name the inputs and outputs.
+
+**Next:** 
+Fix the export and run the adder on the FPGA, using the two buttons as inputs.
+
 
 **Step 2 — Design an FPGA** 
 
@@ -443,4 +454,4 @@ The final proof that the CPU actually works.
 
 ---
 
-*This project is being documented as it happens. Last updated: August 2026*
+*This project is being documented as it happens. Last updated: December 2026*
